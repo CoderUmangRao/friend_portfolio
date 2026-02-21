@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himanshu Tiwari</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Fixed wrapper (top se thoda gap) -->
+<div class="pf-nav-fixed">
+  <nav class="pf-nav" role="navigation" aria-label="Primary">
+    <a class="pf-brand" href="#">
+      <span class="pf-logo">H</span>
+      <span class="pf-name">Himanshu</span>
+    </a>
+
+    <button class="pf-burger" id="pfBurger" aria-label="Open menu" aria-expanded="false" aria-controls="pfMenu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="pf-links" id="pfMenu" aria-hidden="true">
+      <a href="index.html">About</a>
+      <a href="my-work.html">Work</a>
+      <a href="service-price.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a class="pf-cta" href="https://wa.me/918941876178?text=Hi%20Umang%2C%20Let's%20Talk" target="_blank" rel="noopener">Let’s Talk</a>
+    </div>
+  </nav>
+</div>
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+<!-- ////////////// section 1 /////////////////////////////////// -->
+<main>
+
+
+
+<!-- Cursor FX overlay (keep once near end of BODY) -->
+<canvas id="cursorFX" class="cursor-fx" aria-hidden="true"></canvas>
+
+
+<!-- ////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- ///////////////////// section 2 //////////////////////////// -->
+<!-- ============ CONTACT SECTION (CARDS + MULTI-VIEW MAP, NO API KEY) ============ -->
+<section id="contactx" class="contactx-wrap" aria-labelledby="contactx-title">
+  <header class="contactx-head">
+    <h2 id="contactx-title">Get in touch</h2>
+    <p>Call, email or visit us. Map below shows our locations with multiple views.</p>
+  </header>
+
+  <!-- Info cards -->
+  <div class="contactx-grid">
+    <article class="contactx-card" aria-label="Phone">
+      <div class="contactx-ico">📞</div>
+      <div>
+        <h3>Phone</h3>
+        <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+        <p><a href="tel:+911234567890">+91 12345 67890</a></p>
+      </div>
+    </article>
+
+    <article class="contactx-card" aria-label="Email">
+      <div class="contactx-ico">✉️</div>
+      <div>
+        <h3>Email</h3>
+        <p><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></p>
+        <p><a href="mailto:support@yourdomain.com">support@yourdomain.com</a></p>
+      </div>
+    </article>
+
+    <article class="contactx-card" aria-label="Address">
+      <div class="contactx-ico">📍</div>
+      <div>
+        <h3>Address</h3>
+        <p>Head Office: 221B, MG Road, Jaipur, RJ 302001</p>
+        <p>Studio: 14/2, IT Park, Indore, MP 452007</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- Map section -->
+  <section class="contactx-mapsec" aria-labelledby="map-title">
+    <div class="contactx-maphead">
+      <h3 id="map-title">Find us on the map</h3>
+
+      <!-- Layer (view) toggle -->
+      <div class="contactx-toggle" role="group" aria-label="Map view">
+        <button class="contactx-tbtn is-active" data-layer="street" aria-pressed="true">Street</button>
+        <button class="contactx-tbtn" data-layer="terrain" aria-pressed="false">Terrain</button>
+        <button class="contactx-tbtn" data-layer="dark" aria-pressed="false">Dark</button>
+        <button class="contactx-tbtn" data-layer="sat" aria-pressed="false">Satellite</button>
+      </div>
+    </div>
+
+    <!-- Location list -->
+    <div class="contactx-locations" role="tablist" aria-label="Locations">
+      <button class="contactx-lbtn is-active" data-loc="0" role="tab" aria-selected="true">Head Office</button>
+      <button class="contactx-lbtn" data-loc="1" role="tab" aria-selected="false">Studio</button>
+      <button class="contactx-lbtn" data-loc="2" role="tab" aria-selected="false">Support</button>
+    </div>
+
+    <!-- Map container -->
+    <div id="contactx-map" class="contactx-map" role="region" aria-label="Map showing office locations"></div>
+    <p class="contactx-attr">Map by <a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a> • Tiles © providers (OSM, Esri, Stamen/Carto).</p>
+  </section>
+</section>
+
+<!-- Leaflet CSS/JS (no API key needed) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="" crossorigin=""></script>
+
+
+
+
+
+
+
+<!-- ////////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- /////////////////////////////// section 3 ///////////////////////////////////// -->
+
+
+
+<!-- ///////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- //////////////////// section 3.1 ///////////////////////////////////////////// -->
+
+
+ 
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- ///////////////// section 4 ////////////////////////// -->
+
+
+
+<!-- ////////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- /////////////////// section 5 ///////////////////////////// -->
+
+
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- ////////////////////////// section 6 ////////////////// -->
+
+
+
+<!-- /////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- //////////////////////////// section 8 //////////////////////////////// -->
+
+
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- /////////////////////// footer /////////////////// -->
+  <footer class="footer-mini1">
+  <div class="fm1-inner">
+    <!-- Left: brand + blurb -->
+    <div class="fm1-left">
+      <h3 class="fm1-brand">Himanshu<span>.com</span></h3>
+      <p class="fm1-text">
+        I am a freelance UI/UX designer with experience of 2 years. In this time
+        I’ve worked with many big companies & startups.
+      </p>
+    </div>
+
+    <!-- Right: nav -->
+    <nav class="fm1-nav" aria-label="Footer">
+      <a href="#" class="is-active">Home</a>
+      <a href="#">About Me</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <!-- Right: socials -->
+    <div class="fm1-social" aria-label="Social links">
+      <a href="#" aria-label="LinkedIn" class="ring">
+        <!-- LinkedIn icon -->
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="ico">
+          <path fill="currentColor" d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 8h2.9v13H3zM9 8h2.8v1.8h.1c.4-.8 1.5-2 3.6-2 3 0 3.5 2 3.5 4.6V21H16V13.8c0-1.7-.1-3.8-2.3-3.8-2.3 0-2.6 1.8-2.6 3.7V21H9z"/>
+        </svg>
+      </a>
+
+      <a href="#" aria-label="X / Twitter" class="ring">
+        <!-- Minimal X icon -->
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="ico">
+          <path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <a href="#" aria-label="Instagram" class="ring">
+        <!-- Minimal IG icon -->
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="ico">
+          <rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="12" cy="12" r="3.4" fill="currentColor"/>
+          <circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="fm1-bottom">
+    <small>© 2025 Himanshu. All rights reserved.</small>
+  </div>
+</footer>
+
+
+
+</main>
+
+
+<!-- //////////////////// nav bar //////////////////// -->
+<script>
+  (function(){
+    const nav = document.querySelector('.pf-nav');
+    const btn = document.getElementById('pfBurger');
+    const menu = document.getElementById('pfMenu');
+
+    if(!nav || !btn || !menu) return;
+
+    btn.addEventListener('click', ()=>{
+      const open = nav.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open);
+      menu.setAttribute('aria-hidden', String(!open));
+    });
+
+    // outside click close
+    document.addEventListener('click', (e)=>{
+      if(!nav.contains(e.target)){
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded','false');
+        menu.setAttribute('aria-hidden','true');
+      }
+    });
+
+    // esc to close
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape'){
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded','false');
+        menu.setAttribute('aria-hidden','true');
+      }
+    });
+  })();
+</script>
+
+
+<!-- /////////////////// curser ///////////////////////////////// -->
+<script>
+/* ---- keep nav gap dynamic ---- */
+(() => {
+  const nav = document.querySelector('.nav-card');
+  if(!nav) return;
+  const setVars = () => {
+    const h = Math.round(nav.getBoundingClientRect().height);
+    document.documentElement.style.setProperty('--nav-h', h + 'px');
+  };
+  setVars(); addEventListener('resize', setVars);
+})();
+
+/* ---- Multicolor star cursor (visible on white too) ---- */
+(() => {
+  const cvs = document.getElementById('cursorFX');
+  if(!cvs) return;
+  const ctx = cvs.getContext('2d', { alpha:true });
+  let W = innerWidth, H = innerHeight;
+  const DPR = Math.min(devicePixelRatio || 1, 2);
+  function resize(){
+    W = innerWidth; H = innerHeight;
+    cvs.width = W * DPR; cvs.height = H * DPR;
+    cvs.style.width = W+'px'; cvs.style.height = H+'px';
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+  }
+  resize(); addEventListener('resize', resize);
+
+  // particles
+  const P = [];
+  const rand = (a,b)=> a + Math.random()*(b-a);
+  function spawn(x, y, burst=false){
+    const n = burst ? 10 : 5;
+    for(let i=0;i<n;i++){
+      P.push({
+        x, y,
+        vx: rand(-1.6,1.6), vy: rand(-1.6,1.6) - (burst?1:0),
+        r: rand(6,10), rot: rand(0,Math.PI*2), spin: rand(-0.2,0.2),
+        life: burst ? rand(40,70) : rand(28,48),
+        hue: (performance.now()/15 + rand(0,120))%360,
+      });
+    }
+  }
+  let mx=W/2,my=H/2;
+  addEventListener('mousemove', e=>{ mx=e.clientX; my=e.clientY; spawn(mx,my,false); });
+  addEventListener('mousedown', e=> spawn(e.clientX,e.clientY,true));
+  addEventListener('touchmove', e=>{
+    const t=e.touches[0]; if(!t) return; mx=t.clientX; my=t.clientY; spawn(mx,my,false);
+  }, {passive:true});
+  addEventListener('touchstart', e=>{
+    const t=e.touches[0]; if(!t) return; spawn(t.clientX,t.clientY,true);
+  }, {passive:true});
+
+  function drawStar(x,y,r,rot){
+    // 5-point star
+    ctx.beginPath();
+    for(let i=0;i<10;i++){
+      const ang = rot + i*Math.PI/5;
+      const rr = i%2 ? r*0.45 : r;
+      ctx.lineTo(x + Math.cos(ang)*rr, y + Math.sin(ang)*rr);
+    }
+    ctx.closePath();
+  }
+
+  function tick(){
+    ctx.clearRect(0,0,W,H);
+    ctx.globalCompositeOperation = 'lighter'; // nice glow on white
+    for(let i=P.length-1;i>=0;i--){
+      const p=P[i];
+      p.x+=p.vx; p.y+=p.vy; p.vy+=0.02;
+      p.rot+=p.spin; p.life--;
+      const alpha = Math.max(0, Math.min(1, p.life/60));
+      // outer soft glow
+      const grd = ctx.createRadialGradient(p.x,p.y,0, p.x,p.y,p.r*2.2);
+      grd.addColorStop(0, `hsla(${p.hue},100%,60%,${0.35*alpha})`);
+      grd.addColorStop(1, `hsla(${p.hue},100%,60%,0)`);
+      ctx.fillStyle = grd;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r*1.8,0,Math.PI*2); ctx.fill();
+      // star body
+      ctx.fillStyle = `hsla(${p.hue},95%,55%,${0.85*alpha})`;
+      drawStar(p.x,p.y,p.r,p.rot); ctx.fill();
+
+      if(p.life<=0) P.splice(i,1);
+    }
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+
+<script>
+/* ---------- Leaflet map with multiple tile layers (no API key) ---------- */
+(function(){
+  const mapEl = document.getElementById('contactx-map');
+  if(!mapEl || !window.L) return;
+
+  // 1) Locations (edit coordinates & labels)
+  const LOCS = [
+    { name: 'Head Office',  lat: 26.9124, lng: 75.7873,  desc: 'Jaipur HQ' },
+    { name: 'Studio',       lat: 22.7196, lng: 75.8577,  desc: 'Indore Studio' },
+    { name: 'Support',      lat: 28.6139, lng: 77.2090,  desc: 'Delhi Support' },
+  ];
+
+  // 2) Base layers (no key)
+  const layers = {
+    street: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19, attribution: '&copy; OpenStreetMap'
+    }),
+    terrain: L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+      maxZoom: 17, attribution: '&copy; OpenTopoMap'
+    }),
+    dark: L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+      maxZoom: 19, attribution: '&copy; Carto'
+    }),
+    sat: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 19, attribution: '&copy; Esri'
+    })
+  };
+
+  // 3) Map init
+  const map = L.map(mapEl, {
+    center: [LOCS[0].lat, LOCS[0].lng],
+    zoom: 12,
+    layers: [layers.street],
+    scrollWheelZoom: false
+  });
+
+  // 4) Markers
+  const markers = LOCS.map(loc => {
+    const m = L.marker([loc.lat, loc.lng]).addTo(map);
+    m.bindPopup(`<b>${loc.name}</b><br>${loc.desc}`);
+    return m;
+  });
+
+  function focusLoc(i){
+    const loc = LOCS[i];
+    map.setView([loc.lat, loc.lng], 13, { animate: true });
+    markers[i].openPopup();
+    // update pill active state
+    document.querySelectorAll('.contactx-lbtn').forEach((b,idx)=>{
+      const on = idx === i;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', String(on));
+    });
+  }
+
+  // 5) UI handlers: layer toggle
+  document.querySelectorAll('.contactx-tbtn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const key = btn.dataset.layer;
+      Object.values(layers).forEach(l => map.removeLayer(l));
+      layers[key].addTo(map);
+      document.querySelectorAll('.contactx-tbtn').forEach(b=>{
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+    });
+  });
+
+  // 6) UI handlers: location pills
+  document.querySelectorAll('.contactx-lbtn').forEach((btn, idx)=>{
+    btn.addEventListener('click', ()=> focusLoc(idx));
+  });
+
+  // Open first location popup by default
+  focusLoc(0);
+
+  // Resize handling (when section revealed in tabs etc.)
+  window.addEventListener('resize', ()=> map.invalidateSize());
+})();
+</script>
+
+
+</body>
+</html>

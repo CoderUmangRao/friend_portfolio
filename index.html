@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himanshu Tiwari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fixed wrapper (top se thoda gap) -->
+<div class="pf-nav-fixed">
+  <nav class="pf-nav" role="navigation" aria-label="Primary">
+    <a class="pf-brand" href="#">
+      <span class="pf-logo">H</span>
+      <span class="pf-name">Himanshu</span>
+    </a>
+
+    <button class="pf-burger" id="pfBurger" aria-label="Open menu" aria-expanded="false" aria-controls="pfMenu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="pf-links" id="pfMenu" aria-hidden="true">
+      <a href="index.html">About</a>
+      <a href="my-work.html">Work</a>
+      <a href="service-price.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a class="pf-cta" href="https://wa.me/918941876178?text=Hi%20Umang%2C%20Let's%20Talk" target="_blank" rel="noopener">Let’s Talk</a>
+    </div>
+  </nav>
+</div>
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+<!-- ////////////// section 1 /////////////////////////////////// -->
+<main>
+    <!-- ===== Sticky Hero (under the fixed nav) ===== -->
+<section class="hs3-wrap" id="hero">
+  <div class="hs3-card">
+    <div class="hs3-left">
+      <p class="hs3-eyebrow">Hello Welcome</p>
+      <h1 class="hs3-title">
+        I'm <span>Himanshu</span><br/>
+        Product Designer
+      </h1>
+
+      <div class="hs3-ctas">
+        <a class="hs3-btn hs3-btn-primary" href="#contact">Hire Me</a>
+        <a class="hs3-btn hs3-btn-ghost" href="#work">See Portfolio</a>
+      </div>
+
+      <p class="hs3-desc">
+        I create bold & modern interface design with UX knowledge
+        for companies all across the world.
+      </p>
+
+      <div class="hs3-social">
+        <span>Follow Me:</span>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter">TW</a>
+        <a href="#" aria-label="Dribbble">DB</a>
+        <a href="#" aria-label="Behance">BE</a>
+      </div>
+    </div>
+
+    <figure class="hs3-portrait">
+      <!-- replace with your image -->
+      <img src="images/Untitled design (2).png" alt="Himanshu portrait"/>
+    </figure>
+
+    <ul class="hs3-stats" aria-label="Highlights">
+      <li><b>1+</b><small>Years of<br/>Experience</small></li>
+      <li><b>100%</b><small>Success<br/>Rate</small></li>
+      <li><b>15+</b><small>Completed<br/>Project</small></li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- Cursor FX overlay (keep once near end of BODY) -->
+<canvas id="cursorFX" class="cursor-fx" aria-hidden="true"></canvas>
+
+
+<!-- ////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- ///////////////////// section 2 //////////////////////////// -->
+  <!-- ==== Angled Gradient + 3D Rotating Ribbon ==== -->
+<section class="rb1">
+  <!-- back gradient layer -->
+  <div class="rb1-back"></div>
+
+  <!-- 3D stage -->
+  <div class="rb1-stage">
+    <div class="rb1-ribbon">
+      <!-- track 2 (duplicate for seamless loop) -->
+      <ul class="rb1-track" aria-hidden="true">
+        <li class="rb1-item">codebase</li><li class="rb1-sep">✦</li>
+        <li class="rb1-item">tumblr.</li><li class="rb1-sep">✦</li>
+        <li class="rb1-item">AdRoll</li><li class="rb1-sep">✦</li>
+        <li class="rb1-item">django</li><li class="rb1-sep">✦</li>
+        <li class="rb1-item">ashp</li><li class="rb1-sep">✦</li>
+        <li class="rb1-item">codebase</li><li class="rb1-sep">✦</li>
+        <li class="rb1-item">tumblr.</li><li class="rb1-sep">✦</li>
+        <li class="rb1-item">AdRoll</li><li class="rb1-sep">✦</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ////////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- /////////////////////////////// section 3 ///////////////////////////////////// -->
+  <!-- SERVICES: Right-side clickable list -->
+<section class="services-rightlist1" id="services">
+  <div class="sr1-container">
+    <!-- Left: intro -->
+    <div class="sr1-left">
+      <span class="sr1-eyebrow">What I Do</span>
+      <h2 class="sr1-title">High-impact services that move the needle</h2>
+      <p class="sr1-sub">
+        Product-first UI/UX, fast execution, measurable results. From idea to launch
+        — I help brands convert better and grow faster.
+      </p>
+
+      <ul class="sr1-points">
+        <li>Conversion-focused design</li>
+        <li>Fast iterations & neat handoff</li>
+        <li>Funnel, email & automation ready</li>
+      </ul>
+
+      <a class="sr1-cta" href="contactme.html">Start a Project</a>
+    </div>
+
+    <!-- Right: services list (each row = link) -->
+    <div class="sr1-right" role="navigation" aria-label="Services">
+      <a class="sr1-item" href="web-design.html">
+        <span class="sr1-name">Web Design</span>
+        <span class="sr1-meta">Landing, marketing sites</span>
+        <span class="sr1-go" aria-hidden="true"></span>
+      </a>
+
+      <a class="sr1-item" href="app-design.html">
+        <span class="sr1-name">App / Product UI</span>
+        <span class="sr1-meta">Mobile & dashboard UI</span>
+        <span class="sr1-go" aria-hidden="true"></span>
+      </a>
+
+      <a class="sr1-item" href="email-marketing.html">
+        <span class="sr1-name">Email Marketing</span>
+        <span class="sr1-meta">Flows, campaigns, CRM</span>
+        <span class="sr1-go" aria-hidden="true"></span>
+      </a>
+
+      <a class="sr1-item" href="client-onboarding.html">
+        <span class="sr1-name">Client Onboarding</span>
+        <span class="sr1-meta">Forms, automation, docs</span>
+        <span class="sr1-go" aria-hidden="true"></span>
+      </a>
+
+      <a class="sr1-item" href="shopify-store.html">
+        <span class="sr1-name">Shopify Store</span>
+        <span class="sr1-meta">Theme, payments, tracking</span>
+        <span class="sr1-go" aria-hidden="true"></span>
+      </a>
+
+      <a class="sr1-item" href="wixstudio.html">
+        <span class="sr1-name">Wix Studio Websites</span>
+        <span class="sr1-meta">Bookings, events, courses</span>
+        <span class="sr1-go" aria-hidden="true"></span>
+      </a>
+
+      <a class="sr1-item" href="wordpress-ecommerce.html">
+        <span class="sr1-name">WordPress E-commerce</span>
+        <span class="sr1-meta">WooCommerce + gateways</span>
+        <span class="sr1-go" aria-hidden="true"></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ///////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- //////////////////// section 3.1 ///////////////////////////////////////////// -->
+<section class="about-v3" id="about">
+  <div class="a3-container">
+    <div class="a3-grid">
+      <!-- LEFT : Bio / Contact (no cards) -->
+      <aside class="a3-left">
+        <h3 class="a3-eyebrow">Biography</h3>
+        <p class="a3-para">
+          Work with leading international brands & businesses.
+          Focus on clean, conversion-first design.
+        </p>
+
+        <h3 class="a3-eyebrow m24">Contact</h3>
+        <ul class="a3-list">
+          <li><a href="tel:+918941876178">+91&nbsp;89418&nbsp;76178</a></li>
+          <li><a href="mailto:yadavumang8941@gmail.com">yadavumang8941@gmail.com</a></li>
+          <li>Lucknow, Uttar Pradesh, India</li>
+        </ul>
+
+        <div class="a3-stats">
+          <div><span class="n">06</span><span class="u">Yrs</span><small>Experience</small></div>
+          <div><span class="n">387+</span><small>Clients</small></div>
+        </div>
+      </aside>
+
+      <!-- CENTER : Portrait (no card, decorative ring only) -->
+    <!-- CENTER : Polygon portrait with inner tilt (drop this in place of .a3-portrait) -->
+<figure class="a3-poly" id="a3Poly">
+  <!-- gradient double ring (purely decorative) -->
+  <svg class="a3-poly-ring" viewBox="0 0 600 600" aria-hidden="true">
+    <defs>
+      <linearGradient id="a3GradRing" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%"  stop-color="#8b5cf6"/>
+        <stop offset="60%" stop-color="#ff5ea8"/>
+        <stop offset="100%" stop-color="#ff8a00"/>
+      </linearGradient>
+    </defs>
+    <!-- outer & inner strokes -->
+    <polygon points="300,12 570,210 470,570 130,570 30,210"
+             fill="none" stroke="url(#a3GradRing)" stroke-width="10" stroke-linejoin="round" opacity=".9"/>
+    <polygon points="300,42 542,224 456,548 144,548 58,224"
+             fill="none" stroke="url(#a3GradRing)" stroke-width="4" stroke-linejoin="round" opacity=".6"/>
+  </svg>
+
+  <!-- static card (frame) -->
+  <div class="poly-frame"></div>
+
+  <!-- inner card that TILTS -->
+  <div class="poly-tilt" id="polyTilt">
+    <div class="poly-inner" id="polyInner">
+      <img src="images/Media (14).jpeg" alt="Himanshu — Portrait">
+      <span class="poly-shine"></span>
+    </div>
+  </div>
+</figure>
+
+
+      <!-- RIGHT : Features (simple lines) -->
+      <aside class="a3-right">
+        <ul class="a3-feats">
+          <li>
+            <span class="dot"></span>
+            <div>
+              <h4>Brand Growing</h4>
+              <p>Design systems that scale across products & campaigns.</p>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div>
+              <h4>Campaign Planner</h4>
+              <p>Journey mapping, offer stacks, and conversion flows.</p>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div>
+              <h4>Reporting</h4>
+              <p>Experiment design with clear KPI dashboards.</p>
+            </div>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+ 
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- ///////////////// section 4 ////////////////////////// -->
+<section class="journey-section6" aria-labelledby="journey6-title">
+  <div class="j6-wrap">
+    <h2 id="journey6-title">My Journey On Social<br>Media Channels.</h2>
+
+    <div class="j6-grid">
+      <!-- YouTube -->
+      <article class="j6-card j6-youtube">
+        <div class="j6-top">
+          <span class="j6-ico" aria-hidden="true">
+            <!-- YouTube SVG -->
+            <svg viewBox="0 0 24 24" width="26" height="26">
+              <path d="M23 7.5a4 4 0 0 0-2.8-2.8C18.3 4 12 4 12 4s-6.3 0-8.2.7A4 4 0 0 0 1 7.5 41 41 0 0 0 1 12a41 41 0 0 0 .8 4.5 4 4 0 0 0 2.8 2.8C6.7 20 12 20 12 20s6.3 0 8.2-.7a4 4 0 0 0 2.8-2.8A41 41 0 0 0 23 12a41 41 0 0 0 0-4.5Z" fill="currentColor"/>
+              <path d="M10 8.7v6.6l5.7-3.3L10 8.7z" fill="#fff"/>
+            </svg>
+          </span>
+        </div>
+        <div class="j6-body">
+          <div class="j6-num">687<span>k</span></div>
+          <p class="j6-cap">YouTube Subscribers</p>
+          <a class="j6-btn" href="#" aria-label="Follow on YouTube">Follow</a>
+        </div>
+      </article>
+
+      <!-- Facebook -->
+      <article class="j6-card j6-facebook">
+        <div class="j6-top">
+          <span class="j6-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.7V12h2.7V9.7c0-2.7 1.6-4.2 4-4.2 1.2 0 2.5.2 2.5.2v2.7h-1.4c-1.4 0-1.8.9-1.8 1.8V12h3l-.5 2.9h-2.5v7A10 10 0 0 0 22 12z" fill="currentColor"/>
+            </svg>
+          </span>
+        </div>
+        <div class="j6-body">
+          <div class="j6-num">365<span>k</span></div>
+          <p class="j6-cap">Facebook Followers</p>
+          <a class="j6-btn" href="#" aria-label="Follow on Facebook">Follow</a>
+        </div>
+      </article>
+
+      <!-- Instagram -->
+      <article class="j6-card j6-instagram">
+        <div class="j6-top">
+          <span class="j6-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="currentColor"/>
+              <circle cx="12" cy="12" r="3.6" fill="#fff"/>
+              <circle cx="17.6" cy="6.6" r="1.4" fill="#fff"/>
+            </svg>
+          </span>
+        </div>
+        <div class="j6-body">
+          <div class="j6-num">789<span>k</span></div>
+          <p class="j6-cap">Instagram Followers</p>
+          <a class="j6-btn" href="#" aria-label="Follow on Instagram">Follow</a>
+        </div>
+      </article>
+
+      <!-- Twitter/X -->
+      <article class="j6-card j6-twitter">
+        <div class="j6-top">
+          <span class="j6-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24">
+              <path d="M22.46 6c-.77.34-1.6.57-2.47.68a4.3 4.3 0 0 0 1.88-2.38 8.59 8.59 0 0 1-2.72 1.04 4.28 4.28 0 0 0-7.29 3.9A12.14 12.14 0 0 1 3.15 4.9a4.27 4.27 0 0 0 1.33 5.71c-.62-.02-1.21-.2-1.73-.48v.05a4.28 4.28 0 0 0 3.43 4.2 4.3 4.3 0 0 1-1.12.15c-.27 0-.54-.03-.79-.08a4.28 4.28 0 0 0 3.99 2.96A8.59 8.59 0 0 1 2 19.54a12.11 12.11 0 0 0 6.56 1.92c7.87 0 12.18-6.52 12.18-12.18l-.01-.56A8.6 8.6 0 0 0 22.46 6z" fill="currentColor"/>
+            </svg>
+          </span>
+        </div>
+        <div class="j6-body">
+          <div class="j6-num">96<span>k</span></div>
+          <p class="j6-cap">Twitter Followers</p>
+          <a class="j6-btn" href="#" aria-label="Follow on Twitter">Follow</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ////////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- /////////////////// section 5 ///////////////////////////// -->
+<section class="experince-section3" aria-label="Experience stats">
+  <div class="xp3-wrap">
+    <div class="xp3-item">
+      <p class="xp3-eyebrow">Projects Done</p>
+      <div class="xp3-num">15+</div>
+    </div>
+
+    <div class="xp3-item">
+      <p class="xp3-eyebrow">Experience</p>
+      <div class="xp3-num">1+ Years</div>
+    </div>
+
+    <div class="xp3-item">
+      <p class="xp3-eyebrow">Clients Satisfaction</p>
+      <div class="xp3-num">100%</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- ////////////////////////// section 6 ////////////////// -->
+<section class="testimonials-infinite" aria-labelledby="ti-title">
+  <div class="ti-inner">
+    <h2 id="ti-title" class="ti-title">Explore Our Clients Feedback</h2>
+
+    <div class="ti-rail">
+      <!-- The belt contains items duplicated twice for a seamless loop -->
+      <div class="ti-belt">
+        <!-- 1 -->
+        <article class="ti-card">
+          <img class="ti-avatar" src="https://i.pravatar.cc/80?img=11" alt="John Smith">
+          <p class="ti-text">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            Lorem Ipsum has been the industry's standard dummy text ever since.
+          </p>
+          <div class="ti-meta">
+            <h4>John Smith</h4>
+            <small>Basic Company</small>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="ti-card">
+          <img class="ti-avatar" src="https://i.pravatar.cc/80?img=15" alt="Rowhan Smith">
+          <p class="ti-text">
+            Great communication and quick delivery. Designs lifted our product’s clarity and conversion.
+          </p>
+          <div class="ti-meta">
+            <h4>Rowhan Smith</h4>
+            <small>Delvia Company</small>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="ti-card">
+          <img class="ti-avatar" src="https://i.pravatar.cc/80?img=23" alt="Shawla Doe">
+          <p class="ti-text">
+            Pixel-perfect and on time. We’ll be back for our next launch—highly recommended!
+          </p>
+          <div class="ti-meta">
+            <h4>Shawla Doe</h4>
+            <small>Uksaa Company</small>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="ti-card">
+          <img class="ti-avatar" src="https://i.pravatar.cc/80?img=5" alt="Kevin Patel">
+          <p class="ti-text">
+            From audit to UX flows, everything was thoughtful. Support after handoff was superb.
+          </p>
+          <div class="ti-meta">
+            <h4>Kevin Patel</h4>
+            <small>North Labs</small>
+          </div>
+        </article>
+
+        <!-- DUPLICATES (for seamless infinite scroll) -->
+        <article class="ti-card">
+          <img class="ti-avatar" src="https://i.pravatar.cc/80?img=11" alt="John Smith">
+          <p class="ti-text">
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            Lorem Ipsum has been the industry's standard dummy text ever since.
+          </p>
+          <div class="ti-meta">
+            <h4>John Smith</h4>
+            <small>Basic Company</small>
+          </div>
+        </article>
+
+        <article class="ti-card">
+          <img class="ti-avatar" src="https://i.pravatar.cc/80?img=15" alt="Rowhan Smith">
+          <p class="ti-text">
+            Great communication and quick delivery. Designs lifted our product’s clarity and conversion.
+          </p>
+          <div class="ti-meta">
+            <h4>Rowhan Smith</h4>
+            <small>Delvia Company</small>
+          </div>
+        </article>
+
+        <article class="ti-card">
+          <img class="ti-avatar" src="https://i.pravatar.cc/80?img=23" alt="Shawla Doe">
+          <p class="ti-text">
+            Pixel-perfect and on time. We’ll be back for our next launch—highly recommended!
+          </p>
+          <div class="ti-meta">
+            <h4>Shawla Doe</h4>
+            <small>Uksaa Company</small>
+          </div>
+        </article>
+
+        <article class="ti-card">
+          <img class="ti-avatar" src="https://i.pravatar.cc/80?img=5" alt="Kevin Patel">
+          <p class="ti-text">
+            From audit to UX flows, everything was thoughtful. Support after handoff was superb.
+          </p>
+          <div class="ti-meta">
+            <h4>Kevin Patel</h4>
+            <small>North Labs</small>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- /////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- //////////////////////////// section 8 //////////////////////////////// -->
+  <section class="cta-discuss1" id="cta-discuss">
+  <div class="cd1-inner">
+    <h2 class="cd1-title">
+      Have An Awesome Project<br>
+      Idea? Let’s Discuss
+    </h2>
+
+    <a class="cd1-btn"
+       href="https://wa.me/918941876178?text=Hi%20Umang%2C%20I%20want%20to%20start%20a%20project"
+       target="_blank" rel="noopener" aria-label="Start Project on WhatsApp">
+      <span>Start Project</span>
+    </a>
+  </div>
+</section>
+
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////// -->
+ <!-- /////////////////////// footer /////////////////// -->
+  <footer class="footer-mini1">
+  <div class="fm1-inner">
+    <!-- Left: brand + blurb -->
+    <div class="fm1-left">
+      <h3 class="fm1-brand">Himanshu<span>.com</span></h3>
+      <p class="fm1-text">
+        I am a freelance UI/UX designer with experience of 2 years. In this time
+        I’ve worked with many big companies & startups.
+      </p>
+    </div>
+
+    <!-- Right: nav -->
+    <nav class="fm1-nav" aria-label="Footer">
+      <a href="#" class="is-active">Home</a>
+      <a href="#">About Me</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <!-- Right: socials -->
+    <div class="fm1-social" aria-label="Social links">
+      <a href="#" aria-label="LinkedIn" class="ring">
+        <!-- LinkedIn icon -->
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="ico">
+          <path fill="currentColor" d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 8h2.9v13H3zM9 8h2.8v1.8h.1c.4-.8 1.5-2 3.6-2 3 0 3.5 2 3.5 4.6V21H16V13.8c0-1.7-.1-3.8-2.3-3.8-2.3 0-2.6 1.8-2.6 3.7V21H9z"/>
+        </svg>
+      </a>
+
+      <a href="#" aria-label="X / Twitter" class="ring">
+        <!-- Minimal X icon -->
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="ico">
+          <path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <a href="#" aria-label="Instagram" class="ring">
+        <!-- Minimal IG icon -->
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" class="ico">
+          <rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="12" cy="12" r="3.4" fill="currentColor"/>
+          <circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="fm1-bottom">
+    <small>© 2025 Himanshu. All rights reserved.</small>
+  </div>
+</footer>
+
+
+
+</main>
+
+
+<!-- //////////////////// nav bar //////////////////// -->
+<script>
+  (function(){
+    const nav = document.querySelector('.pf-nav');
+    const btn = document.getElementById('pfBurger');
+    const menu = document.getElementById('pfMenu');
+
+    if(!nav || !btn || !menu) return;
+
+    btn.addEventListener('click', ()=>{
+      const open = nav.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open);
+      menu.setAttribute('aria-hidden', String(!open));
+    });
+
+    // outside click close
+    document.addEventListener('click', (e)=>{
+      if(!nav.contains(e.target)){
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded','false');
+        menu.setAttribute('aria-hidden','true');
+      }
+    });
+
+    // esc to close
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape'){
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded','false');
+        menu.setAttribute('aria-hidden','true');
+      }
+    });
+  })();
+</script>
+
+
+<!-- /////////////////// curser ///////////////////////////////// -->
+<script>
+/* ---- keep nav gap dynamic ---- */
+(() => {
+  const nav = document.querySelector('.nav-card');
+  if(!nav) return;
+  const setVars = () => {
+    const h = Math.round(nav.getBoundingClientRect().height);
+    document.documentElement.style.setProperty('--nav-h', h + 'px');
+  };
+  setVars(); addEventListener('resize', setVars);
+})();
+
+/* ---- Multicolor star cursor (visible on white too) ---- */
+(() => {
+  const cvs = document.getElementById('cursorFX');
+  if(!cvs) return;
+  const ctx = cvs.getContext('2d', { alpha:true });
+  let W = innerWidth, H = innerHeight;
+  const DPR = Math.min(devicePixelRatio || 1, 2);
+  function resize(){
+    W = innerWidth; H = innerHeight;
+    cvs.width = W * DPR; cvs.height = H * DPR;
+    cvs.style.width = W+'px'; cvs.style.height = H+'px';
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+  }
+  resize(); addEventListener('resize', resize);
+
+  // particles
+  const P = [];
+  const rand = (a,b)=> a + Math.random()*(b-a);
+  function spawn(x, y, burst=false){
+    const n = burst ? 10 : 5;
+    for(let i=0;i<n;i++){
+      P.push({
+        x, y,
+        vx: rand(-1.6,1.6), vy: rand(-1.6,1.6) - (burst?1:0),
+        r: rand(6,10), rot: rand(0,Math.PI*2), spin: rand(-0.2,0.2),
+        life: burst ? rand(40,70) : rand(28,48),
+        hue: (performance.now()/15 + rand(0,120))%360,
+      });
+    }
+  }
+  let mx=W/2,my=H/2;
+  addEventListener('mousemove', e=>{ mx=e.clientX; my=e.clientY; spawn(mx,my,false); });
+  addEventListener('mousedown', e=> spawn(e.clientX,e.clientY,true));
+  addEventListener('touchmove', e=>{
+    const t=e.touches[0]; if(!t) return; mx=t.clientX; my=t.clientY; spawn(mx,my,false);
+  }, {passive:true});
+  addEventListener('touchstart', e=>{
+    const t=e.touches[0]; if(!t) return; spawn(t.clientX,t.clientY,true);
+  }, {passive:true});
+
+  function drawStar(x,y,r,rot){
+    // 5-point star
+    ctx.beginPath();
+    for(let i=0;i<10;i++){
+      const ang = rot + i*Math.PI/5;
+      const rr = i%2 ? r*0.45 : r;
+      ctx.lineTo(x + Math.cos(ang)*rr, y + Math.sin(ang)*rr);
+    }
+    ctx.closePath();
+  }
+
+  function tick(){
+    ctx.clearRect(0,0,W,H);
+    ctx.globalCompositeOperation = 'lighter'; // nice glow on white
+    for(let i=P.length-1;i>=0;i--){
+      const p=P[i];
+      p.x+=p.vx; p.y+=p.vy; p.vy+=0.02;
+      p.rot+=p.spin; p.life--;
+      const alpha = Math.max(0, Math.min(1, p.life/60));
+      // outer soft glow
+      const grd = ctx.createRadialGradient(p.x,p.y,0, p.x,p.y,p.r*2.2);
+      grd.addColorStop(0, `hsla(${p.hue},100%,60%,${0.35*alpha})`);
+      grd.addColorStop(1, `hsla(${p.hue},100%,60%,0)`);
+      ctx.fillStyle = grd;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r*1.8,0,Math.PI*2); ctx.fill();
+      // star body
+      ctx.fillStyle = `hsla(${p.hue},95%,55%,${0.85*alpha})`;
+      drawStar(p.x,p.y,p.r,p.rot); ctx.fill();
+
+      if(p.life<=0) P.splice(i,1);
+    }
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+
+<script>
+(() => {
+  const root  = document.getElementById('polyTilt');
+  const card  = document.getElementById('polyInner');
+
+  if (!root || !card) return;
+
+  const MAX = 12; // max tilt in degrees
+
+  function clamp(n, a, b){ return Math.max(a, Math.min(b, n)); }
+
+  function setTilt(x, y){
+    const r = root.getBoundingClientRect();
+    const px = clamp((x - r.left)/r.width  - .5, -1, 1);
+    const py = clamp((y - r.top )/r.height - .5, -1, 1);
+    const rx = (-py) * MAX, ry = (px) * MAX;
+    card.style.transform =
+      `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateZ(18px)`;
+    // move shine
+    card.style.setProperty('--mx', `${(px+0.5)*100}%`);
+    card.style.setProperty('--my', `${(py+0.5)*100}%`);
+  }
+  function reset(){ card.style.transform = 'translateZ(0)'; }
+
+  root.addEventListener('mousemove', e => setTilt(e.clientX, e.clientY));
+  root.addEventListener('mouseleave', reset);
+
+  // Touch support
+  root.addEventListener('touchmove', e => {
+    const t = e.touches[0]; if (!t) return;
+    setTilt(t.clientX, t.clientY);
+  }, {passive:true});
+  root.addEventListener('touchend', reset);
+
+  // Device tilt (mobile)
+  window.addEventListener('deviceorientation', e => {
+    if (e.beta == null || e.gamma == null) return;
+    const px = clamp(e.gamma/45, -1, 1);
+    const py = clamp(e.beta /45, -1, 1);
+    const rx = (-py) * MAX, ry = (px) * MAX;
+    card.style.transform =
+      `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateZ(18px)`;
+    card.style.setProperty('--mx', `${(px+0.5)*100}%`);
+    card.style.setProperty('--my', `${(py+0.5)*100}%`);
+  }, true);
+})();
+</script>
+
+
+</body>
+</html>

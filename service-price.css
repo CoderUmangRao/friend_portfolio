@@ -1,0 +1,101 @@
+/* ==================== WHITE THEME PRICING — STYLES ==================== */
+.pricingx-wrap{
+  --text:#0b1220; --muted:#5b667a; --line:#e7eaf0; --panel:#ffffff;
+  --accent:#7c5cff; --accent2:#2563eb; --chip:#0b1220;
+  background:#fff; color:var(--text);
+  padding:clamp(32px,6vw,80px) 16px;
+}
+.pricingx-head{ text-align:center; max-width:1100px; margin:0 auto 28px; }
+.pricingx-head h2{ font-size:clamp(28px,4vw,42px); margin:.2em 0; }
+.pricingx-head p{ color:var(--muted); }
+
+.pricingx-section{ max-width:1200px; margin:28px auto 0; }
+.pricingx-section-head{ margin-bottom:10px; }
+.pricingx-section-head h3{ font-size:clamp(20px,3vw,28px); margin:0 0 4px; }
+.pricingx-sub{ color:var(--muted); margin:0; }
+
+/* Grid for plan cards */
+.pricingx-grid{
+  display:grid; gap:18px; margin-top:16px;
+  grid-template-columns: repeat(12, 1fr);
+}
+.pricingx-card{
+  grid-column: span 12;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:18px;
+  box-shadow:0 10px 24px rgba(10,20,40,.06);
+  display:flex; flex-direction:column; gap:12px;
+  transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.pricingx-card:hover{ transform:translateY(-4px); box-shadow:0 16px 40px rgba(10,20,40,.10); border-color:#dfe3ea; }
+.pricingx-card--highlight{ border:2px solid var(--accent); box-shadow:0 16px 44px rgba(124,92,255,.18); position:relative; }
+.pricingx-ribbon{
+  position:absolute; top:12px; right:-16px; background:var(--accent); color:#fff; padding:6px 14px;
+  font-size:12px; border-radius:999px; box-shadow:0 8px 18px rgba(124,92,255,.35);
+}
+
+.pricingx-top{ display:flex; justify-content:space-between; align-items:center; }
+.pricingx-name{ margin:0; font-size:18px; }
+.pricingx-badge{
+  font-size:12px; padding:6px 10px; border-radius:999px; background:#f6f7ff; color:#3741c0; border:1px solid #e2e6ff;
+}
+.pricingx-badge--dynamic{ background:#ecfdf5; color:#0f766e; border-color:#cdeee5; }
+
+.pricingx-price{ display:flex; align-items:flex-end; gap:6px; }
+.pricingx-currency{ font-weight:800; font-size:18px; }
+.pricingx-value{ font-size:30px; font-weight:800; letter-spacing:.2px; }
+.pricingx-unit{ color:var(--muted); }
+
+.pricingx-feats{ list-style:none; padding:0; margin:8px 0 0; }
+.pricingx-feats li{ padding:8px 0; border-bottom:1px dashed var(--line); }
+.pricingx-feats li:last-child{ border-bottom:0; }
+
+.pricingx-cta{ display:flex; gap:10px; margin-top:auto; }
+.pricingx-btn{
+  flex:1; text-align:center; text-decoration:none; font-weight:800; color:#fff;
+  background:linear-gradient(180deg, var(--accent2), #1e40af);
+  padding:12px; border-radius:12px; transition:.18s; box-shadow:0 12px 24px rgba(37,99,235,.22);
+}
+.pricingx-btn:hover{ filter:brightness(.98); transform:translateY(-1px); }
+.pricingx-btn--primary{ background:linear-gradient(180deg, var(--accent), #6b4aff); box-shadow:0 12px 24px rgba(124,92,255,.22); }
+.pricingx-btn--outline{
+  background:#fff; color:var(--accent2); border:2px solid var(--accent2);
+  box-shadow:none;
+}
+.pricingx-btn--outline:hover{ background:#f7faff; }
+
+/* Responsive columns */
+@media (min-width:680px){
+  .pricingx-card{ grid-column: span 6; }
+}
+@media (min-width:1024px){
+  .pricingx-card{ grid-column: span 4; }
+}
+
+/* Add-ons grid */
+.pricingx-grid--addons .pricingx-addon{
+  grid-column: span 12;
+  background:var(--panel);
+  border:1px dashed var(--line);
+  border-radius:14px;
+  padding:16px;
+  transition:border-color .2s ease, box-shadow .2s ease;
+}
+.pricingx-grid--addons .pricingx-addon:hover{ border-color:#cad2dc; box-shadow:0 8px 20px rgba(10,20,40,.06); }
+.pricingx-addon-top{ display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:4px; }
+.pricingx-chip{ font-size:12px; padding:6px 10px; border-radius:999px; background:#f1f5f9; color:#0b1220; border:1px solid #e5eaf1; }
+
+@media (min-width:680px){
+  .pricingx-grid--addons .pricingx-addon{ grid-column: span 6; }
+}
+@media (min-width:1024px){
+  .pricingx-grid--addons .pricingx-addon{ grid-column: span 4; }
+}
+
+.pricingx-addons-cta{ margin-top:16px; display:flex; justify-content:center; }
+.pricingx-note{ text-align:center; color:#6b7280; margin-top:18px; }
+
+/* Focus states */
+.pricingx-btn:focus{ outline:3px solid rgba(124,92,255,.45); outline-offset:2px; }
